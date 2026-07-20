@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Allows Retrofit to connect to the university API. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".FitnessApplication"
+        android:allowBackup="true"
+        android:label="Fitness App"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FitnessAppNew">
+
+        <!-- Details screen -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!-- Dashboard screen -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+
+        <!-- Login and launcher screen -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>
